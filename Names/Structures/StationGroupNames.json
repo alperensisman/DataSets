@@ -1,0 +1,584 @@
+{
+    "Trade": {
+        "Market": [
+            "",
+            "Civic",
+            "Mercantile",
+            "Central"
+        ],
+        "Bazaar": [
+            "",
+            "Agora",
+            "Streetwise",
+            "Lantern"
+        ],
+        "Exchange": [
+            "",
+            "Interstellar",
+            "Clearing",
+            "Parity"
+        ],
+        "Stores": [
+            "",
+            "Retail",
+            "Vendor",
+            "Stockroom"
+        ],
+        "Plaza": [
+            "",
+            "Promenade",
+            "Fountain",
+            "Forum"
+        ],
+        "Hub": [
+            "",
+            "Nexus",
+            "Conduit",
+            "Junction"
+        ],
+        "Harbour": [
+            "",
+            "Anchorage",
+            "Quay",
+            "Breakwater"
+        ],
+        "Yards": [
+            "",
+            "Freight",
+            "Container",
+            "Cargo"
+        ],
+        "Terminal": [
+            "",
+            "Checkpoint",
+            "Transit",
+            "Gatehouse"
+        ],
+        "Concourse": [
+            "",
+            "Atrium",
+            "Arcade",
+            "Galleria"
+        ],
+        "Business": [
+            "",
+            "Commerce",
+            "Venture",
+            "Ledger"
+        ],
+        "Corporation": [
+            "",
+            "Conglomerate",
+            "Syndicate",
+            "Charter"
+        ],
+        "Enterprise": [
+            "",
+            "Pioneer",
+            "Expeditionary",
+            "Pathfinder"
+        ],
+        "Holdings": [
+            "",
+            "Portfolio",
+            "Trustee",
+            "Stewardship"
+        ],
+        "Investments": [
+            "",
+            "Capital",
+            "Equity",
+            "Yield"
+        ],
+        "Loans": [
+            "",
+            "Credit",
+            "Lender",
+            "Collateral"
+        ],
+        "Service": [
+            "",
+            "Support",
+            "Concierge",
+            "Aid"
+        ],
+        "Produce": [
+            "",
+            "Fresh",
+            "Orchard",
+            "Provision"
+        ]
+    },
+    "Docking": {
+        "Dock": [
+            "",
+            "Berth",
+            "Mooring",
+            "Slipway"
+        ],
+        "Starport": [
+            "",
+            "Clarity",
+            "Prime",
+            "Astral"
+        ],
+        "Port": [
+            "",
+            "Free",
+            "Outer",
+            "Customs"
+        ],
+        "Harbour": [
+            "",
+            "Haven",
+            "Tidegate",
+            "Seafront"
+        ],
+        "Landing": [
+            "",
+            "Descent",
+            "Approach",
+            "Touchdown"
+        ],
+        "Platform": [
+            "",
+            "Pad",
+            "Gantry",
+            "Stage"
+        ],
+        "Terminal": [
+            "",
+            "Airlock",
+            "Manifest",
+            "Embark"
+        ],
+        "Yards": [
+            "",
+            "Shipwright",
+            "Drydock",
+            "Keel"
+        ],
+        "Fleet": [
+            "",
+            "Armada",
+            "Squadron",
+            "Command"
+        ],
+        "Outpost": [
+            "",
+            "Farpoint",
+            "Waystation",
+            "Periphery"
+        ],
+        "Gateway": [
+            "",
+            "Jumpgate",
+            "Threshold",
+            "Aperture"
+        ],
+        "Jump": [
+            "",
+            "Vector",
+            "Catapult",
+            "Flash"
+        ],
+        "Hyperspace": [
+            "",
+            "Rift",
+            "Liminal",
+            "Transitline"
+        ],
+        "Relay": [
+            "",
+            "Beacon",
+            "Signal",
+            "Repeater"
+        ]
+    },
+    "Military": {
+        "Military": [
+            "",
+            "Martial",
+            "Warbound",
+            "Legion"
+        ],
+        "Defence": [
+            "",
+            "Bulwark",
+            "Shielded",
+            "Guardline"
+        ],
+        "Arsenal": [
+            "",
+            "Armory",
+            "Munitions",
+            "Ordnance"
+        ],
+        "Barracks": [
+            "",
+            "Billet",
+            "Drill",
+            "Cohort"
+        ],
+        "Bastion": [
+            "",
+            "Citadel",
+            "Rampart",
+            "Keep"
+        ],
+        "Fort": [
+            "",
+            "Iron",
+            "Stonewall",
+            "Redoubt"
+        ],
+        "Stronghold": [
+            "",
+            "Holdfast",
+            "Lockdown",
+            "Aegis"
+        ],
+        "Garrison": [
+            "",
+            "Ward",
+            "Occupation",
+            "Guarded"
+        ],
+        "Navy": [
+            "",
+            "Orbital",
+            "Admiralty",
+            "SeaSteel"
+        ],
+        "Forces": [
+            "",
+            "Combined",
+            "Strike",
+            "Tactical"
+        ],
+        "Wars": [
+            "",
+            "Frontline",
+            "Conflict",
+            "Campaign"
+        ],
+        "Sentinel": [
+            "",
+            "Vigilant",
+            "Sentry",
+            "Lookout"
+        ],
+        "Base": [
+            "",
+            "Forward",
+            "Highsec",
+            "Forwardpost"
+        ],
+        "Headquarters": [
+            "",
+            "Central",
+            "Directorate",
+            "Commandery"
+        ],
+        "Patrol": [
+            "",
+            "Ranger",
+            "Sweep",
+            "Intercept"
+        ],
+        "Watch": [
+            "",
+            "Nightwatch",
+            "Overwatch",
+            "Perimeter"
+        ]
+    },
+    "Mining": {
+        "Mining": [
+            "",
+            "Prospect",
+            "Lode",
+            "Digsite"
+        ],
+        "Mine": [
+            "",
+            "Deepcore",
+            "Pitfall",
+            "Shaft"
+        ],
+        "Mines": [
+            "",
+            "Vein",
+            "Seam",
+            "Quarry"
+        ],
+        "Extraction": [
+            "",
+            "Strip",
+            "Pull",
+            "Harvest"
+        ],
+        "Excavation": [
+            "",
+            "Bore",
+            "Trench",
+            "Cutaway"
+        ],
+        "Drilling": [
+            "",
+            "Rotary",
+            "Auger",
+            "Spiral"
+        ],
+        "Refinery": [
+            "",
+            "Smelter",
+            "Purity",
+            "Crucible"
+        ],
+        "Industrial": [
+            "",
+            "Heavy",
+            "Factory",
+            "Ironworks"
+        ],
+        "Industries": [
+            "",
+            "Sectoral",
+            "Consortium",
+            "Guild"
+        ],
+        "Manufacture": [
+            "",
+            "Forge",
+            "Build",
+            "Fabric"
+        ],
+        "Manufacturing": [
+            "",
+            "Assembly",
+            "Linework",
+            "Machina"
+        ],
+        "Production": [
+            "",
+            "Output",
+            "Yieldrate",
+            "Throughput"
+        ],
+        "Rigs": [
+            "",
+            "Platformed",
+            "Derrick",
+            "Frame"
+        ],
+        "Silo": [
+            "",
+            "Stockpile",
+            "Vaulted",
+            "Reservoir"
+        ],
+        "Tooling": [
+            "",
+            "Gearworks",
+            "Fittings",
+            "Instrument"
+        ],
+        "Works": [
+            "",
+            "Workshop",
+            "Foundry",
+            "Mill"
+        ]
+    },
+    "Research": {
+        "Research": [
+            "",
+            "Inquiry",
+            "RnD",
+            "Thinktank"
+        ],
+        "Labs": [
+            "",
+            "Experimental",
+            "Bench",
+            "Prototype"
+        ],
+        "Laboratory": [
+            "",
+            "Clinical",
+            "Sterile",
+            "Whitecoat"
+        ],
+        "Laboratories": [
+            "",
+            "Campus",
+            "Annex",
+            "Wing"
+        ],
+        "Scientific": [
+            "",
+            "Empirical",
+            "Methodic",
+            "Scholarly"
+        ],
+        "Observatory": [
+            "",
+            "Stellar",
+            "Lens",
+            "Skywatch"
+        ],
+        "Survey": [
+            "",
+            "Cartography",
+            "Recon",
+            "Sampling"
+        ],
+        "Analysis": [
+            "",
+            "Forensic",
+            "Parsing",
+            "Metrics"
+        ],
+        "Development": [
+            "",
+            "Applied",
+            "Iteration",
+            "Blueprint"
+        ],
+        "Innovations": [
+            "",
+            "Novelty",
+            "Breakthrough",
+            "Vanguard"
+        ],
+        "Technology": [
+            "",
+            "Systems",
+            "Silicon",
+            "Techno"
+        ],
+        "Technologies": [
+            "",
+            "Cyber",
+            "Quantum",
+            "Neural"
+        ],
+        "Information": [
+            "",
+            "Databank",
+            "Archive",
+            "Index"
+        ],
+        "Discovery": [
+            "",
+            "Eureka",
+            "Finding",
+            "Reveal"
+        ],
+        "Exploration": [
+            "",
+            "Deepfield",
+            "Outreach",
+            "Traverse"
+        ]
+    },
+    "Habitat": {
+        "Habitat": [
+            "",
+            "Residential",
+            "Lifedome",
+            "Homing"
+        ],
+        "Colony": [
+            "",
+            "Newborn",
+            "Settler",
+            "Pioneer"
+        ],
+        "Colonies": [
+            "",
+            "Clustered",
+            "Federated",
+            "Networked"
+        ],
+        "Settlement": [
+            "",
+            "Civilian",
+            "Rooted",
+            "Grounded"
+        ],
+        "City": [
+            "",
+            "Metro",
+            "Capital",
+            "Sprawling"
+        ],
+        "Town": [
+            "",
+            "Local",
+            "Riverside",
+            "Marketown"
+        ],
+        "Homestead": [
+            "",
+            "Hearth",
+            "Farmstead",
+            "Backcountry"
+        ],
+        "Sanctuary": [
+            "",
+            "Haven",
+            "Protected",
+            "Refuge"
+        ],
+        "Oasis": [
+            "",
+            "Verdant",
+            "Spring",
+            "Greenbelt"
+        ],
+        "Gardens": [
+            "",
+            "Arboretum",
+            "Terrace",
+            "Bloom"
+        ],
+        "Park": [
+            "",
+            "Commons",
+            "Meadow",
+            "Trailhead"
+        ],
+        "Villas": [
+            "",
+            "Elite",
+            "Secluded",
+            "Suncrest"
+        ],
+        "Hospice": [
+            "",
+            "Care",
+            "Quietude",
+            "Respite"
+        ],
+        "Hospital": [
+            "",
+            "Medbay",
+            "Trauma",
+            "Surgical"
+        ],
+        "Infirmary": [
+            "",
+            "Wardroom",
+            "Clinic",
+            "Recovery"
+        ],
+        "Estate": [
+            "",
+            "Private",
+            "Manor",
+            "Legacy"
+        ]
+    }
+}
